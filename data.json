@@ -1,0 +1,64 @@
+{
+  "updatedAt": "2026-11-29",
+  "milestone": 10000,
+  "currency": "INR",
+  "tasks": [
+    {
+      "id": "task-01",
+      "title": "Create DD IoT Command Centre",
+      "owner": "Alex / DD IoT Solutions",
+      "status": "progress",
+      "note": "Dashboard repository created; deployment and verification in progress."
+    },
+    {
+      "id": "task-02",
+      "title": "Complete IoT Build & Debug Toolkit",
+      "owner": "Alex / DD IoT Solutions",
+      "status": "done",
+      "note": "PDF guide and editable Excel workbook generated; not hardware-validated."
+    },
+    {
+      "id": "task-03",
+      "title": "Validate toolkit content and safety notes",
+      "owner": "Alex / DD IoT Solutions",
+      "status": "pending",
+      "note": "Review exact board references and practical accuracy before selling."
+    },
+    {
+      "id": "task-04",
+      "title": "Publish product listing and verify payment delivery",
+      "owner": "Alex / DD IoT Solutions",
+      "status": "pending",
+      "note": "₹149 is only a proposed test price; storefront and payment provider not configured."
+    },
+    {
+      "id": "task-05",
+      "title": "Prepare organic product promotion",
+      "owner": "Alex / DD IoT Solutions",
+      "status": "pending",
+      "note": "Create honest preview images, short demo and launch copy after validation."
+    },
+    {
+      "id": "task-06",
+      "title": "Reach first ₹10,000 in collected revenue",
+      "owner": "DD IoT Solutions",
+      "status": "pending",
+      "note": "Target only. Count customer payments after they are actually received."
+    }
+  ],
+  "activity": [
+    {
+      "date": "2026-11-29T00:00:00Z",
+      "message": "Command Centre baseline prepared; initial actual collections recorded as ₹0."
+    },
+    {
+      "date": "2026-11-29T00:00:00Z",
+      "message": "IoT Build & Debug Toolkit draft files generated (PDF + XLSX)."
+    },
+    {
+      "date": "2026-11-29T00:00:00Z",
+      "message": "Public GitHub repository created for DD IoT Command Centre."
+    }
+  ],
+  "transactions": []
+}
