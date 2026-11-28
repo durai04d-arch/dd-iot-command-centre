@@ -1,4 +1,4 @@
-const CACHE_NAME="dd-command-centre-v2";
+const CACHE_NAME="dd-command-centre-v3";
 const APP_SHELL=["/","/index.html","/manifest.webmanifest","/icons/icon.svg","/data.json"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()));
