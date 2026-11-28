@@ -36,7 +36,8 @@ a{color:var(--cyan);text-decoration:none}.wrap{max-width:1240px;margin:auto;padd
 let deferredInstallPrompt=null;
 const installBtn=document.getElementById("installBtn");
 window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;installBtn.textContent="Install app";installBtn.classList.add("visible")});
-installBtn.classList.add("visible");\ninstallBtn.addEventListener("click",async()=>{if(deferredInstallPrompt){deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installBtn.classList.remove("visible");return;}alert("To install DD IoT Command Centre:\\n\\nChrome / Edge: use the Install icon in the address bar or Menu → Cast, save and share → Install page as app.\\n\\nAndroid Chrome: Menu → Add to Home screen / Install app.\\n\\niPhone / iPad Safari: Share → Add to Home Screen.");});
+installBtn.classList.add("visible");
+installBtn.addEventListener("click",async()=>{if(deferredInstallPrompt){deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installBtn.classList.remove("visible");return;}alert("To install DD IoT Command Centre:\\n\\nChrome / Edge: use the Install icon in the address bar or Menu → Cast, save and share → Install page as app.\\n\\nAndroid Chrome: Menu → Add to Home screen / Install app.\\n\\niPhone / iPad Safari: Share → Add to Home Screen.");});
 window.addEventListener("appinstalled",()=>{installBtn.classList.remove("visible");document.getElementById("networkState").textContent="Installed"});
 function updateNetwork(){const el=document.getElementById("networkState");el.textContent=navigator.onLine?"Online":"Offline mode";el.classList.toggle("offlinePill",!navigator.onLine)}
 window.addEventListener("online",updateNetwork);window.addEventListener("offline",updateNetwork);updateNetwork();
