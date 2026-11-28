@@ -1,6 +1,6 @@
 # DD IoT Solutions — Command Centre
 
-A lightweight operations dashboard for active work, product readiness, and an actual-receipts revenue ledger.
+A lightweight installable Progressive Web App (PWA) for active work, product readiness, and an actual-receipts revenue ledger.
 
 ## Stack
 - Static HTML, CSS and JavaScript (no build step)
@@ -11,7 +11,7 @@ A lightweight operations dashboard for active work, product readiness, and an ac
 ## Deploy
 Import this repository into Vercel. Framework preset: **Other**. Build command: leave empty. Output directory: `.` (repository root).
 
-## Data model and honest accounting
+## PWA features\n- Installable from supported browsers over HTTPS. The browser controls when its install prompt is available.\n- Service worker caches the app shell and baseline JSON for repeat visits and offline startup after the first successful load.\n- Baseline JSON uses network-first refresh with cached fallback.\n- Browser-local task and transaction edits remain local to that browser; they are not shared or synced.\n\n## Data model and honest accounting
 - `data.json` contains the baseline tasks, activity and confirmed transaction records.
 - Dashboard edits are saved in the current browser only. Use Export backup to preserve them.
 - To make a shared update visible to every visitor, update `data.json` through a reviewed GitHub commit; Vercel will redeploy.
