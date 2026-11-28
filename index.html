@@ -33,6 +33,14 @@ a{color:var(--cyan);text-decoration:none}.wrap{max-width:1240px;margin:auto;padd
 <footer class="foot"><span>DD IoT Solutions · Internal operations view</span><span>Source data: <a href="./data.json" target="_blank">data.json</a> · <a href="https://vercel.com" target="_blank" rel="noreferrer">Vercel</a></span></footer>
 </div>
 <script>
+let deferredInstallPrompt=null;
+const installBtn=document.getElementById("installBtn");
+window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;installBtn.classList.add("visible")});
+installBtn.addEventListener("click",async()=>{if(!deferredInstallPrompt)return;deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installBtn.classList.remove("visible")});
+window.addEventListener("appinstalled",()=>{installBtn.classList.remove("visible");document.getElementById("networkState").textContent="Installed"});
+function updateNetwork(){const el=document.getElementById("networkState");el.textContent=navigator.onLine?"Online":"Offline mode";el.classList.toggle("offlinePill",!navigator.onLine)}
+window.addEventListener("online",updateNetwork);window.addEventListener("offline",updateNetwork);updateNetwork();
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(error=>console.error("Service worker registration failed",error)))}
 const STORE="dd-iot-command-centre-v1";
 let baseData={tasks:[],activity:[],transactions:[],milestone:10000};
 let state={tasks:[],activity:[],transactions:[]};
