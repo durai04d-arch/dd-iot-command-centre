@@ -1,0 +1,29 @@
+{
+  "name": "DD IoT Solutions Command Centre",
+  "short_name": "DD Command",
+  "description": "DD IoT Solutions work, product progress and revenue command centre.",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#101a2b",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
