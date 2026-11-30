@@ -1,7 +1,7 @@
 {
-  "name": "DD IoT Solutions Command Centre",
+  "name": "DD IoT Command Centre & Alex Desk",
   "short_name": "DD Command",
-  "description": "DD IoT Solutions work, product progress and revenue command centre.",
+  "description": "DD IoT operations and owner communication desk.",
   "id": "/",
   "start_url": "/?source=pwa",
   "scope": "/",
@@ -24,6 +24,19 @@
       "sizes": "192x192 512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Alex Desk",
+      "short_name": "Alex",
+      "url": "/alex.html",
+      "icons": [
+        {
+          "src": "/icons/icon.svg",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
