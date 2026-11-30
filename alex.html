@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2b">
+<meta name="description" content="Private communication desk for Durai and Alex at DD IoT Solutions.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<title>Alex Desk · DD IoT Solutions</title>
+<style>
+:root{color-scheme:dark;--bg:#09111e;--panel:#111e30;--line:#263b55;--text:#edf5ff;--muted:#9aacc2;--cyan:#58d8e8;--amber:#ffc66d;--green:#65d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#17304c,transparent 42%),var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,sans-serif}a{color:var(--cyan);text-decoration:none}.wrap{max-width:900px;margin:auto;padding:24px 18px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{display:flex;gap:12px;align-items:center}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#58d8e8,#6b91ff);color:#071521;font-weight:900;display:grid;place-items:center}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--cyan);font-weight:800}.brand h1{font-size:18px;margin:2px 0}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#1a2b42;color:var(--text);border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#06131d}.hero{margin:26px 0 16px;padding:26px;border:1px solid #31516b;border-radius:20px;background:linear-gradient(120deg,#142b44,#102033 65%,#12313c)}.hero h2{font-size:clamp(25px,5vw,38px);letter-spacing:-.04em;line-height:1.1;margin:8px 0}.hero p{color:#b5c6d9;max-width:650px;margin:8px 0 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:linear-gradient(180deg,#142238,#101b2b);border:1px solid var(--line);border-radius:16px;padding:19px}.card h3{margin:0 0 8px;font-size:16px}.muted{color:var(--muted);font-size:13px}.steps{display:grid;gap:12px;margin-top:14px}.step{display:flex;gap:11px;align-items:flex-start}.num{flex:0 0 26px;height:26px;border-radius:8px;background:#1c3b50;color:var(--cyan);display:grid;place-items:center;font-weight:800;font-size:12px}.status{display:inline-flex;border:1px solid #5a4b2c;color:var(--amber);padding:5px 9px;border-radius:99px;font-size:11px;font-weight:700}.note{margin-top:14px;padding:12px 14px;border-left:3px solid var(--amber);background:#211d17;border-radius:8px;color:#ddc9a8;font-size:12px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.foot{margin-top:20px;color:#8195ad;font-size:11px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:20px}.wrap{padding:18px 13px 40px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="mark">A</div><div><div class="eyebrow">DD IoT Solutions</div><h1>Alex Desk</h1></div></div><a class="btn" href="/">← Command Centre</a></header>
+<section class="hero"><div class="eyebrow">Owner communication channel</div><h2>Durai ↔ Alex</h2><p>One place to handle owner-only blockers. When a task needs your identity, decision, signature, credentials or payment action, Alex will send an email request with the exact next step. Open it here and reply securely through your Gmail account.</p></section>
+<div class="grid">
+<section class="card"><span class="status">Owner action channel</span><h3 style="margin-top:12px">Alex needs your attention?</h3><p class="muted">Check the dedicated request label in your DD IoT Gmail. Request emails will use the subject prefix <strong>[ALEX REQUEST]</strong> so they are easy to find.</p><div class="actions"><a class="btn primary" href="https://mail.google.com/mail/u/0/#search/subject%3A%5BALEX+REQUEST%5D" target="_blank" rel="noopener">Open Alex requests ↗</a><a class="btn" href="mailto:ddiotsolutions@gmail.com?subject=Re%3A%20%5BALEX%20REQUEST%5D">Reply by email</a></div></section>
+<section class="card"><h3>How the handoff works</h3><div class="steps"><div class="step"><span class="num">1</span><div><strong>Alex hits a blocker</strong><div class="muted">A task needs an owner-only action.</div></div></div><div class="step"><span class="num">2</span><div><strong>You receive an email</strong><div class="muted">It explains the blocker, why it needs you, and the exact action.</div></div></div><div class="step"><span class="num">3</span><div><strong>Reply or complete it</strong><div class="muted">Use Gmail or the linked service. Never send passwords or secret keys by email.</div></div></div><div class="step"><span class="num">4</span><div><strong>Work resumes</strong><div class="muted">Once the required confirmation is available, the next automation run can continue.</div></div></div></div></section>
+<section class="card"><h3>What Alex can handle</h3><p class="muted">Routine research, drafting, code changes, status checks, record updates and safe reversible operations within connected permissions.</p><p class="muted">Every important run should be recorded in the Command Centre work log.</p></section>
+<section class="card"><h3>What stays with you</h3><p class="muted">KYC and identity verification, banking, payment gateway activation, purchases, paid upgrades, contracts, signatures, legal acceptance and sensitive credentials.</p><p class="muted">Alex will prepare the steps but will not impersonate you or bypass these controls.</p></section>
+</div>
+<div class="note"><strong>Honest limitation:</strong> this page is the PWA front door, not a live chat socket or a continuously running AI. Email is the reliable alert channel in this first version. The PWA does not store your private messages or credentials. Keep your Gmail account protected with its normal sign-in and two-step verification.</div>
+<footer class="foot"><span>DD IoT Solutions · Alex Desk</span><span>v1 · Email-backed owner handoff</span></footer>
+</main>
+<script>
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}))}
+</script>
+</body></html>
