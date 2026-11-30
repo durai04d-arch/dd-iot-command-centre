@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "milestone": 10000,
   "currency": "INR",
   "tasks": [
@@ -65,9 +65,20 @@
       "owner": "DD IoT Solutions",
       "status": "pending",
       "note": "Business target only, not a forecast or guarantee. Current confirmed customer collections: ₹0. Record only verified payments net of refunds."
+    },
+    {
+      "id": "task-10",
+      "title": "Persistent DD IoT daily operations",
+      "owner": "Alex / DD IoT Solutions",
+      "status": "progress",
+      "note": "Daily automation configured for 8:30 AM Asia/Kolkata starting 2026-12-01. Reviews Gmail, HubSpot, Wix, GitHub and Vercel where connected; reconciles verified revenue; carries out safe routine work; updates this Command Centre. Financial, KYC, legal and sensitive actions remain owner-only."
     }
   ],
   "activity": [
+    {
+      "date": "2026-11-30T05:43:00Z",
+      "message": "Configured persistent DD IoT Daily Operations automation for 8:30 AM IST daily, starting 2026-12-01. Routine work may proceed within connected permissions; no calls/WhatsApp, spending, KYC, contracts or financial commitments. Existing confirmed collections remain ₹0."
+    },
     {
       "date": "2026-11-29T16:15:00Z",
       "message": "Deep Research report completed: plugin ecosystem, zero-investment income models, automation limits and human touchpoints reviewed. Digital downloads ranked strongest for semi-automated operation; fully human-free income is not realistically guaranteed."
