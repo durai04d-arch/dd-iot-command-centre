@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "milestone": 10000,
   "currency": "INR",
   "tasks": [
@@ -8,73 +8,77 @@
       "title": "Command Centre PWA",
       "owner": "Alex / DD IoT Solutions",
       "status": "done",
-      "note": "Live and browser-verified: https://dd-iot-command-centre.vercel.app. Tracks tasks, activity and confirmed collections."
+      "note": "Live Command Centre PWA: https://dd-iot-command-centre.vercel.app. Production deployment was verified READY at the start of the 2026-12-01 operations run. This run updates only operating data; existing app structure is preserved."
     },
     {
       "id": "task-02",
       "title": "Create and package IoT digital products",
       "owner": "Alex / DD IoT Solutions",
       "status": "done",
-      "note": "ESP32 guide ₹149, project documentation templates ₹99, costing tracker ₹99. ZIP bundle created. Product content and sample prices still need final technical/market validation."
+      "note": "Three digital products are published with downloadable files attached: ESP32 & IoT Starter Guide ₹149, IoT Project Documentation Templates ₹99, and IoT Project Costing & Tracker ₹99. Prices and file attachments verified in Wix Stores V3. Product content, technical accuracy and buyer value still need final validation. Catalogue prices are not revenue."
     },
     {
       "id": "task-03",
       "title": "Publish DD IoT digital storefront",
       "owner": "Alex / DD IoT Solutions",
       "status": "done",
-      "note": "Wix storefront published on free Wix host: https://headless-izyweldeqmd-durai04d-1408.wix-site-host.com/ . Catalogue and product pages uploaded; public pages returned HTTP 200."
+      "note": "DD IoT Solutions Digital is published on the free Wix host: https://headless-izyweldeqmd-durai04d-1408.wix-site-host.com/. Wix Stores V3 read confirmed 3 visible INR digital products with live product-page URLs and attached files. Orders and transactions are currently zero; real checkout readiness is tracked separately in task-04."
     },
     {
       "id": "task-04",
       "title": "Enable real checkout and payout",
       "owner": "DD IoT Solutions",
       "status": "blocked",
-      "note": "Wix free plan does not currently allow real payment collection. No payment gateway is active and no end-to-end paid purchase/download has been verified. Requires owner account/payment/KYC action or an eligible no-upfront-cost provider."
+      "note": "Wix site remains on the Free plan. Wix Payments app is installed, but app installation alone does not prove an active merchant account. The Wix self-serve Wix Payments connection documentation lists US, CA, GB, ES, AT, BE, FI, DE, IT, NL, PT, CH and LT; India is not listed. Read-only Wix order search returned 0 orders and transaction history returned 0 transactions. Owner-only: review Wix Dashboard → Settings → Accept Payments for an India-supported provider and complete any required onboarding/KYC or eligible plan decision. No payment setup or upgrade was attempted."
     },
     {
       "id": "task-05",
       "title": "Build autonomous digital-product sales channel",
       "owner": "Alex / DD IoT Solutions",
       "status": "progress",
-      "note": "Deep Research identifies digital downloads as the strongest low-cost automation candidate, but traffic, KYC, payout thresholds, refunds and customer support remain human touchpoints. No Gumroad account/connector is confirmed connected."
+      "note": "Three downloadable digital products are live, but there is no verified checkout activity or payment transaction. Continue free organic discovery and product validation. The most actionable no-cost revenue path this run is a tightly scoped website enquiry improvement service, rather than assuming the storefront can currently collect payments."
     },
     {
       "id": "task-06",
       "title": "Validate product accuracy and buyer value",
       "owner": "Alex / DD IoT Solutions",
       "status": "pending",
-      "note": "Review technical accuracy, board compatibility, safety notes, spreadsheet formulas and illustrative BOM prices before promoting as finished professional products."
+      "note": "Wix confirms all 3 visible digital products have downloadable files attached. Technical QA remains outstanding: ESP32 board/firmware compatibility, safety notes, workbook formulas, illustrative BOM prices and template completeness. No technical content certification was claimed this run."
     },
     {
       "id": "task-07",
       "title": "Organic discovery and product promotion",
       "owner": "Alex / DD IoT Solutions",
       "status": "pending",
-      "note": "Prepare searchable useful tutorials, previews and product links. Do not claim traffic or sales until analytics/payment evidence exists. No paid ads or subscriptions."
+      "note": "Gmail received a Google Search Console alert on 2026-11-29 for “Alternative page with proper canonical tag”. This can be expected canonicalisation and is not automatically a defect. GSC Wizard currently has no registered property, so affected URLs and Google-selected canonicals could not be inspected. No SEO edits were made. Owner action: connect/register the verified ddiotsolutions.in property in GSC Wizard or provide a usable GSC property connection."
     },
     {
       "id": "task-08",
       "title": "Convert prospects into first paid service project",
       "owner": "Alex / DD IoT Solutions",
       "status": "progress",
-      "note": "13 email attempts recorded; 2 known bounces, 11 without known bounce but delivery not confirmed, no customer replies or orders identified. Three latest admissions-page emails sent to Paavai, Trinity College for Women and Excel Public School. Do not duplicate or send more without instruction."
+      "note": "14 outbound email attempts recorded (13 previous + 1 new on 2026-12-01). 2 known bounces remain; no new bounce notice was found in this mailbox review. 0 customer replies and 0 orders identified. The 4 most recent earlier emails to Paavai, Trinity College for Women, Excel Public School and Gricton Construction remain unanswered. One new, non-duplicate, tailored email was sent to Selvam College of Technology’s publicly listed admissions address after verifying its official email directory. The 12 attempts without a known bounce are not confirmed delivered. No repeat follow-ups were sent."
     },
     {
       "id": "task-09",
       "title": "Reach first ₹10,000 in actual collections",
       "owner": "DD IoT Solutions",
       "status": "pending",
-      "note": "Business target only, not a forecast or guarantee. Current confirmed customer collections: ₹0. Record only verified payments net of refunds."
+      "note": "Confirmed customer collections remain ₹0 / ₹10,000. Evidence checked: Wix order search = 0 orders; Wix payment transaction history = 0 transactions; Gmail payment-notification search = no relevant result; HubSpot deals = 0. Count only actual cleared payments net of refunds. No draft, catalogue price, enquiry or sent email is revenue."
     },
     {
       "id": "task-10",
       "title": "Persistent DD IoT daily operations",
       "owner": "Alex / DD IoT Solutions",
       "status": "progress",
-      "note": "Daily automation configured for 8:30 AM Asia/Kolkata starting 2026-12-01. Reviews Gmail, HubSpot, Wix, GitHub and Vercel where connected; reconciles verified revenue; carries out safe routine work; updates this Command Centre. Financial, KYC, legal and sensitive actions remain owner-only."
+      "note": "Daily operations run completed for 2026-12-01. Reviewed Gmail, HubSpot, Wix, GitHub, Vercel and available GSC status. One targeted business email sent; no CRM records changed, no calls/WhatsApp, no paid spend, no KYC/legal acceptance, no banking access and no payment-provider setup. Command Centre operating data is being updated through the existing GitHub→Vercel deployment path."
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-01T03:02:11Z",
+      "message": "2026-12-01 daily operations. Past: 13 previous outreach attempts and 2 known bounces; no customer replies/orders recorded. Current: Gmail reviewed for new enquiries, replies, bounces and payment notifications; no new customer enquiry, reply, bounce or payment notification found. Four recent earlier prospect emails remain unanswered. Sent one non-duplicate, tailored email to Selvam College of Technology admissions using the official public admissions directory; send was verified in Sent. HubSpot read-only review: 2 sample contacts, 1 sample company, 0 deals, 2 sample tasks, 2 sample email logs, 2 sample meetings and 0 notes; no genuine CRM leads were present, so no CRM writes were made. Wix: Free-plan site published; 3 visible INR digital products with files attached, priced ₹149, ₹99 and ₹99; 0 orders and 0 payment transactions. Vercel: Command Centre production deployment was READY at run start; latest observed GitHub commit was b3125accf86c77c0250cbc64067c41c28849edd2. GSC: alert for “Alternative page with proper canonical tag”; GSC Wizard has no registered property, so affected URLs were not inspectable. Next: owner to review Wix payment-provider onboarding for India and connect the GSC property; Alex to continue free prospect qualification and technical QA. Lead counts: 14 total email attempts, 2 known bounces, 0 replies, 0 deals; no CRM writes. Revenue evidence: Wix orders 0, Wix transactions 0, payment emails 0; confirmed collections ₹0 of ₹10,000."
+    },
     {
       "date": "2026-11-30T05:43:00Z",
       "message": "Configured persistent DD IoT Daily Operations automation for 8:30 AM IST daily, starting 2026-12-01. Routine work may proceed within connected permissions; no calls/WhatsApp, spending, KYC, contracts or financial commitments. Existing confirmed collections remain ₹0."
