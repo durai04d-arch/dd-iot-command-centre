@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "milestone": 10000,
   "currency": "INR",
   "tasks": [
@@ -29,52 +29,56 @@
       "title": "Enable real checkout and payout",
       "owner": "DD IoT Solutions",
       "status": "blocked",
-      "note": "Wix site remains on the Free plan. Wix Payments app is installed, but app installation alone does not prove an active merchant account. The Wix self-serve Wix Payments connection documentation lists US, CA, GB, ES, AT, BE, FI, DE, IT, NL, PT, CH and LT; India is not listed. Read-only Wix order search returned 0 orders and transaction history returned 0 transactions. Owner-only: review Wix Dashboard → Settings → Accept Payments for an India-supported provider and complete any required onboarding/KYC or eligible plan decision. No payment setup or upgrade was attempted."
+      "note": "Wix site remains on the Free plan. Wix Payments app is installed, but an active provider/merchant account is not verified. Read-only checks on 2026-12-02: Wix eCommerce orders = 0; Wix payment transactions since site launch (including refunds) = 0; Wix Invoices V2 = 0. The 3 visible DIGITAL INR products remain published with attached PDF/DOCX/XLSX files. Owner-only: review Wix Dashboard → Settings → Accept Payments for an India-supported provider and complete any required onboarding/KYC or eligible plan decision. No payment setup or upgrade was attempted."
     },
     {
       "id": "task-05",
       "title": "Build autonomous digital-product sales channel",
       "owner": "Alex / DD IoT Solutions",
       "status": "progress",
-      "note": "Three downloadable digital products are live, but there is no verified checkout activity or payment transaction. Continue free organic discovery and product validation. The most actionable no-cost revenue path this run is a tightly scoped website enquiry improvement service, rather than assuming the storefront can currently collect payments."
+      "note": "Three digital products are live with downloadable files, but the store has no orders, payment transactions or invoices. Until a payment route is enabled, the most actionable no-cost path is tightly scoped, one-at-a-time service outreach. On 2026-12-02, one new targeted email was sent to Aishwarya College of Engineering and Technology offering an optional mobile-first course enquiry/callback flow separate from its formal admissions process, from ₹1,499 depending on scope. No response or sale is claimed."
     },
     {
       "id": "task-06",
       "title": "Validate product accuracy and buyer value",
       "owner": "Alex / DD IoT Solutions",
       "status": "pending",
-      "note": "Wix confirms all 3 visible digital products have downloadable files attached. Technical QA remains outstanding: ESP32 board/firmware compatibility, safety notes, workbook formulas, illustrative BOM prices and template completeness. No technical content certification was claimed this run."
+      "note": "Technical QA remains pending. Wix metadata confirms 3 visible DIGITAL products with attached files: ESP32 guide PDF, project documentation DOCX, and costing tracker XLSX. This metadata does not validate technical accuracy. Next: review ESP32 board/firmware compatibility, safety notes, workbook formulas and template completeness before stronger promotion."
     },
     {
       "id": "task-07",
       "title": "Organic discovery and product promotion",
       "owner": "Alex / DD IoT Solutions",
       "status": "pending",
-      "note": "Gmail received a Google Search Console alert on 2026-11-29 for “Alternative page with proper canonical tag”. This can be expected canonicalisation and is not automatically a defect. GSC Wizard currently has no registered property, so affected URLs and Google-selected canonicals could not be inspected. No SEO edits were made. Owner action: connect/register the verified ddiotsolutions.in property in GSC Wizard or provide a usable GSC property connection."
+      "note": "Google Search Console alert received 2026-11-29 for “Alternative page with proper canonical tag”; this is not automatically a defect. On 2026-12-02, GSC Wizard still returned no registered properties and no shared account with a current plan. Owner action: connect the Google account and verify/register ddiotsolutions.in in Search Console before analysis. No SEO edits were made."
     },
     {
       "id": "task-08",
       "title": "Convert prospects into first paid service project",
       "owner": "Alex / DD IoT Solutions",
       "status": "progress",
-      "note": "14 outbound email attempts recorded (13 previous + 1 new on 2026-12-01). 2 known bounces remain; no new bounce notice was found in this mailbox review. 0 customer replies and 0 orders identified. The 4 most recent earlier emails to Paavai, Trinity College for Women, Excel Public School and Gricton Construction remain unanswered. One new, non-duplicate, tailored email was sent to Selvam College of Technology’s publicly listed admissions address after verifying its official email directory. The 12 attempts without a known bounce are not confirmed delivered. No repeat follow-ups were sent."
+      "note": "Gmail Sent history shows 16 business outreach messages to 15 unique prospect addresses (one earlier duplicate to the same SP Builders address); 2 known bounces and 0 customer replies as of 2026-12-02. The two bounced addresses are suppressed from future outreach; the remaining sent messages are not confirmed delivered. One new non-duplicate email was sent and verified in Gmail Sent to Aishwarya College of Engineering and Technology’s publicly listed admissions address after reviewing its public programme and admissions pages. Offer: optional mobile-first preliminary enquiry/callback form, separate from the official TNEA / Anna University process, from ₹1,499 depending on requirements. No follow-up sent and no reply yet."
     },
     {
       "id": "task-09",
       "title": "Reach first ₹10,000 in actual collections",
       "owner": "DD IoT Solutions",
       "status": "pending",
-      "note": "Confirmed customer collections remain ₹0 / ₹10,000. Evidence checked: Wix order search = 0 orders; Wix payment transaction history = 0 transactions; Gmail payment-notification search = no relevant result; HubSpot deals = 0. Count only actual cleared payments net of refunds. No draft, catalogue price, enquiry or sent email is revenue."
+      "note": "Confirmed customer collections remain ₹0 / ₹10,000. Evidence checked 2026-12-02: Wix eCommerce orders = 0; Wix payment transactions = 0; Wix Invoices V2 = 0; HubSpot deals = 0 and HubSpot orders = 0; Gmail payment-notification search returned no relevant customer payment. HubSpot COMMERCE_PAYMENT read access is NOT_AVAILABLE, so it was not used. No cleared-payment evidence exists. Catalogue prices, enquiries, sent emails and drafts are not revenue."
     },
     {
       "id": "task-10",
       "title": "Persistent DD IoT daily operations",
       "owner": "Alex / DD IoT Solutions",
       "status": "progress",
-      "note": "Daily operations run completed for 2026-12-01. Reviewed Gmail, HubSpot, Wix, GitHub, Vercel and available GSC status. One targeted business email sent; no CRM records changed, no calls/WhatsApp, no paid spend, no KYC/legal acceptance, no banking access and no payment-provider setup. Command Centre operating data is being updated through the existing GitHub→Vercel deployment path."
+      "note": "Daily operations run completed for 2026-12-02. Reviewed Gmail inbox, sent messages, bounces and payment notifications; HubSpot contacts, companies, deals, tasks, emails, meetings, calls, notes and orders; Wix catalogue, orders, transactions and invoices; GitHub recent commits; Vercel projects/deployments/live data; and GSC property availability. One targeted non-duplicate email sent to Aishwarya College of Engineering and Technology. No CRM writes (sample-only CRM data; HubSpot write confirmation still required), no public website/code changes, no calls/WhatsApp, spending, KYC, legal acceptance, banking access, refunds or financial commitments. Command Centre operating data updated in this commit; live deployment verification follows."
     }
   ],
   "activity": [
+    {
+      "date": "2026-12-02T03:04:19Z",
+      "message": "2026-12-02 daily operations. Past: 15 business outreach messages to 14 unique prospect addresses before today's email (including one earlier duplicate to SP Builders); 2 known bounces and no customer replies. Current: Gmail inbox/sent reviewed; no new customer enquiry, reply, bounce or payment notification. Two historical bounces verified (one recipient domain NXDOMAIN; one remote server relay denied) and both suppressed from future outreach. Sent one new, non-duplicate, tailored email to Aishwarya College of Engineering and Technology at its publicly listed admissions address after checking the official site: its public admissions page describes a formal application process and its homepage lists six UG programmes. Offer is an optional mobile-first preliminary enquiry/callback flow, explicitly separate from the official TNEA/Anna University process, from ₹1,499 depending on requirements; send verified in Gmail Sent. No reply yet. HubSpot read-only: 2 sample contacts, 1 sample company, 0 deals, 2 sample tasks, 2 sample email records, 2 sample meetings, 2 sample calls, 0 notes and 0 orders; COMMERCE_PAYMENT read access is NOT_AVAILABLE. Wix Stores V3: 3 visible digital INR products (₹149, ₹99, ₹99) with PDF/DOCX/XLSX files attached; Wix eCommerce orders 0, payment transactions 0, Invoices V2 0. Vercel: Command Centre project latest deployment before this commit is READY at production; live data.json last observed with 2026-12-01 baseline. GSC Wizard: no registered properties. Next: verify this Command Centre data deployment and live data.json; owner to review Wix India-supported payment-provider onboarding and connect verified GSC property; Alex to continue non-duplicate prospect qualification and technical QA. Lead counts: 16 business outreach messages to 15 unique prospects, 2 known bounces, 0 customer replies; HubSpot has no genuine leads/deals. Revenue evidence: Wix orders 0, transactions 0, invoices 0; HubSpot deals/orders 0; payment notification search 0; confirmed collections ₹0 / ₹10,000."
+    },
     {
       "date": "2026-12-01T03:02:11Z",
       "message": "2026-12-01 daily operations. Past: 13 previous outreach attempts and 2 known bounces; no customer replies/orders recorded. Current: Gmail reviewed for new enquiries, replies, bounces and payment notifications; no new customer enquiry, reply, bounce or payment notification found. Four recent earlier prospect emails remain unanswered. Sent one non-duplicate, tailored email to Selvam College of Technology admissions using the official public admissions directory; send was verified in Sent. HubSpot read-only review: 2 sample contacts, 1 sample company, 0 deals, 2 sample tasks, 2 sample email logs, 2 sample meetings and 0 notes; no genuine CRM leads were present, so no CRM writes were made. Wix: Free-plan site published; 3 visible INR digital products with files attached, priced ₹149, ₹99 and ₹99; 0 orders and 0 payment transactions. Vercel: Command Centre production deployment was READY at run start; latest observed GitHub commit was b3125accf86c77c0250cbc64067c41c28849edd2. GSC: alert for “Alternative page with proper canonical tag”; GSC Wizard has no registered property, so affected URLs were not inspectable. Next: owner to review Wix payment-provider onboarding for India and connect the GSC property; Alex to continue free prospect qualification and technical QA. Lead counts: 14 total email attempts, 2 known bounces, 0 replies, 0 deals; no CRM writes. Revenue evidence: Wix orders 0, Wix transactions 0, payment emails 0; confirmed collections ₹0 of ₹10,000."
