@@ -10,9 +10,14 @@
 @media(max-width:1000px){.app{grid-template-columns:205px 1fr}.content{padding:22px 20px}.topbar{padding:0 20px}.metrics{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
 @media(max-width:700px){.app{display:block}.sidebar{position:fixed;z-index:8;inset:0 auto 0 0;width:260px;transform:translateX(-100%);transition:transform .2s;box-shadow:20px 0 60px #0008}.sidebar.open{transform:translateX(0)}.mobilemenu{display:inline-flex}.topbar{height:62px;padding:0 14px}.content{padding:20px 14px 40px}.pagehead{flex-direction:column}.pagehead h1{font-size:23px}.metrics{gap:9px}.metric{padding:12px}.metric .num{font-size:22px}.formgrid{grid-template-columns:1fr}.formgrid .full{grid-column:auto}.topright .pill:first-child{display:none}}
 </style>
-</head>
+<style>
+#authGate{position:fixed;inset:0;z-index:30;background:#08111f;display:grid;place-items:center;padding:20px}
+.authcard{width:min(420px,100%);background:#102138;border:1px solid #34506d;border-radius:18px;padding:26px}
+.authcard h1{font-size:24px;margin:8px 0}.authcard p{color:#91a6bf;font-size:13px}.authcard form{display:grid;gap:12px;margin-top:18px}
+#authMessage{min-height:20px;color:#56d7e8;font-size:12px}
+</style>\n</head>
 <body>
-<div class="app">
+<div id="authGate"><div class="authcard"><div class="logo">DD</div><div class="eyebrow" style="margin-top:15px">SECURE OWNER ACCESS</div><h1>Alex Calling Centre</h1><p>Sign in with your DD IoT workspace email. We will send a one-time sign-in link.</p><form id="authForm"><input class="field" id="authEmail" type="email" required placeholder="Your email address"><button class="btn primary" type="submit">Send secure sign-in link</button></form><div id="authMessage"></div><p class="tiny">No password is collected by this page. Access to records is restricted by Supabase row-level security.</p></div></div>\n<div class="app" id="appRoot" style="display:none">
 <aside class="sidebar" id="sidebar">
  <div class="brand"><div class="logo">DD</div><div><strong>Alex Calling Centre</strong><small>DD IoT Solutions</small></div></div>
  <div><div class="navlabel">WORKSPACE</div><nav class="nav" id="nav">
@@ -29,7 +34,7 @@
  <div class="sidefoot"><b>Alex · Calling agent</b><p id="agentState">Telephony not connected. Outbound calls are disabled.</p></div>
 </aside>
 <main class="main">
- <header class="topbar"><div class="row"><button class="btn mobilemenu" id="menuBtn">☰</button><div class="crumb">DD IoT Solutions <b>/ <span id="crumb">Overview</span></b></div></div><div class="topright"><span class="pill warn" id="connection">● Telephony offline</span><span class="pill">Workspace · Owner</span><div class="avatar">A</div></div></header>
+ <header class="topbar"><div class="row"><button class="btn mobilemenu" id="menuBtn">☰</button><div class="crumb">DD IoT Solutions <b>/ <span id="crumb">Overview</span></b></div></div><div class="topright"><span class="pill warn" id="connection">● Telephony offline</span><span class="pill">Workspace · Owner</span><button class="btn" id="signOut">Sign out</button><div class="avatar">A</div></div></header>
  <div class="content">
   <section class="pagehead"><div><div class="eyebrow">AI appointment operations</div><h1 id="title">Good morning. Here's your calling desk.</h1><p id="subtitle">Manage customers, calling workflows, conversation records and follow-up actions in one place.</p></div><div class="actions"><button class="btn" id="addCustomer">＋ Add customer</button><button class="btn primary" id="newCall" disabled title="Connect a telephony provider in Settings first">＋ New outbound call</button></div></section>
   <div class="notice"><b>Setup status:</b> This workspace is newly initialized. No real calls or customer records have been imported. Connect a telephony provider and configure the secure server integration before enabling outbound calling.</div>
@@ -71,7 +76,7 @@ $('#menuBtn').onclick=()=>$('#sidebar').classList.toggle('open');
 function openModal(){$('#modal').classList.add('show');$('input[name=name]').focus()}
 function closeModal(){$('#modal').classList.remove('show');$('#customerForm').reset()}
 $('#addCustomer').onclick=openModal;$('#closeModal').onclick=closeModal;$('#cancelModal').onclick=closeModal;$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))closeModal()});
-$('#customerForm').addEventListener('submit',e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target));let a=read(store.customers);a.push({...d,id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),created:new Date().toISOString()});write(store.customers,a);closeModal();go('customers')});
+$('#customerForm').addEventListener('submit',async e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target));let btn=e.submitter;btn.disabled=true;btn.textContent='Saving…';try{const {error}=await sb.from('alex_customers').insert({owner_id:currentUser.id,full_name:d.name,phone_e164:d.phone,email:d.email||null,lead_source:d.source.toLowerCase(),call_purpose:d.purpose||null});if(error)throw error;await loadCustomers();closeModal();go('customers')}catch(err){alert('Could not save customer: '+err.message)}finally{btn.disabled=false;btn.textContent='Save customer'}});
 $('#newCall').onclick=()=>go('settings');
 render();
 </script>
